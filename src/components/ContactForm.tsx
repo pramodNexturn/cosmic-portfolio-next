@@ -131,7 +131,7 @@ export default function ContactForm() {
           <div style={{ color: "var(--accent-cyan)", fontWeight: "bold", marginBottom: 8 }}>
             [TRANSMISSION SUCCESSFUL]
           </div>
-          <div>&gt; Initiating secure secure-socket connection... Done.</div>
+          <div>&gt; Initiating secure-socket connection... Done.</div>
           <div>&gt; Delivering payload...</div>
           <div style={{ margin: "8px 0", paddingLeft: 12, borderLeft: "2px solid var(--accent-cyan)", color: "var(--text-secondary)" }}>
             Name: {formData.name}<br />
