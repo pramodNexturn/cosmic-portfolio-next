@@ -121,12 +121,12 @@ export default function CosmicCanvas() {
           const dist = Math.sqrt(dx * dx + dy * dy);
 
           if (dist < mouse.radius) {
-            const lineAlpha = (1 - dist / mouse.radius) * 0.15;
+            const lineAlpha = (1 - dist / mouse.radius) * 0.45;
             ctx.beginPath();
             ctx.moveTo(s.x, s.y);
             ctx.lineTo(mouse.x, mouse.y);
             ctx.strokeStyle = `rgba(0, 245, 212, ${lineAlpha})`;
-            ctx.lineWidth = 0.7;
+            ctx.lineWidth = 1.5;
             ctx.shadowBlur = 0;
             ctx.stroke();
           }
